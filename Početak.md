@@ -1,7 +1,3 @@
-## # Pokušat ćemo raditi preko desktop aplikacije "Sourcetree".
-* Navodno to više preporučuju ("bolje je od GitHub desktop aplikacije"),
-* ovo je link: [SourceTree](https://www.sourcetreeapp.com/).
-* Malo je zeznuto za postaviti pa bi trebao baš preko razgovora to riješiti pojedinačno.
-* (Naravno - možemo i neku drugu aplikaciju uzeti).
-
-* to je sve ako ćemo uopće raditi sa ovom metodom...
+Ipak ćemo koristiti u visual studio (push/pull)
+* tutorial link:[tutorial link](https://www.youtube.com/watch?v=LJKkJI-gE38&t=0s&list=LLoROLt0i4ZoBxlJ7AmMME9A&index=2&fbclid=IwAR2r8GkNzHEwy2LKCoAAtC1erI-sJXJXMYOpfOBkoKAGGHqt_gpglLDBwjk) 
+* od 1:00 pa na dalje
